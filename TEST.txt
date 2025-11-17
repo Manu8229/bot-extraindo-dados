@@ -1,0 +1,6 @@
+preciso de automação para criar uma planilha extraindo dados do site http://www.tjrj.jus.br, dentro desse site acessar consultas na janela
+Cidadão e extrair os dados da agenda de sessões do 2 grau https://www3.tjrj.jus.br/agendaweb/#/sessoesJulgamento/2grau
+ e criar uma automação para enviar email com esses dados em pdf 
+Me explique como podemos fazer essa automação utilizando python. 
+não gere o programa vamos discutir o projeto e ver o que será necessário.
+
